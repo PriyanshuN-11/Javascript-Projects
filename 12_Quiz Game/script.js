@@ -14,10 +14,22 @@ else{
     console.log("your answer is wrong")
 }
 
+
+
 const Question2 = prompt("which is best 3060ti or 5090?");
 const answer2 = "5090"
 if (Question2.toUpperCase() === answer2){
     console.log(`${userName} your answer number 2 is correct`)
+}
+else{
+    console.log("your answer is wrong")
+}
+
+
+const Question3 = prompt("are you a human? ");
+const answer3 = "YES"
+if (Question3.toUpperCase() === answer3){
+    console.log(`${userName} your answer number 3 is correct`)
 }
 else{
     console.log("your answer is wrong")
