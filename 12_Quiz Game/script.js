@@ -13,3 +13,12 @@ if (Question1.toUpperCase() === "CPU" ){
 else{
     console.log("your answer is wrong")
 }
+
+const Question2 = prompt("which is best 3060ti or 5090?");
+const answer2 = "5090"
+if (Question2.toUpperCase() === answer2){
+    console.log(`${userName} your answer number 2 is correct`)
+}
+else{
+    console.log("your answer is wrong")
+}
