@@ -4,6 +4,7 @@ const prompt = require("prompt-sync")();
 
 const userName = prompt("Enter Your Name:");
 let answer = 0;
+const totalQuestions = 3;
 
 
 const Question1 = prompt("what is the brain of compuer?");
@@ -38,4 +39,7 @@ else{
     console.log("your answer is wrong")
 }
 
+let  percent = Math.round((answer/totalQuestions)*100)
+
 console.log("you got", answer ,"correct")
+console.log("you got", percent.toString(), "%")
