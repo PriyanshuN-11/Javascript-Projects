@@ -46,3 +46,7 @@ else {
 
 
 }
+
+console.log(`you won : ${win} rounds `);
+console.log(`you losses : ${losses} rounds `);
+console.log(`you draw : ${ties} rounds `);
