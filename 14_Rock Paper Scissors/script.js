@@ -2,7 +2,9 @@ const prompt = require("prompt-sync")();
 
 const choice = prompt("Enter Rock, Paper or Scissor : ")
 
-console.log(choice)
+let win = 0;
+let losses = 0;
+let ties = 0;
 
 if ( choice !== "Rock" && choice !== "Paper"  && choice !== "Scissor")
 {
